@@ -22,7 +22,7 @@ window.CALL_COACH_SITE = {
 
 `WINDOWS_URL` and `MAC_URL` are placeholders because hosting is not chosen yet. A value is used as a download link only when it starts with `http://` or `https://`.
 
-The installers are large: about **510 MB** for Windows and about **270 MB** for Mac. Keep those files out of git. Host them beside the site, then paste the public file URLs into `config.js`.
+The installers are large: about **180 MB** each for Windows and Mac. Keep those files out of git. Host them beside the site, then paste the public file URLs into `config.js`.
 
 ## Free hosting options
 
@@ -38,7 +38,7 @@ Nothing below is set up. Leave this app repository private. Publish the site fro
 ### Cloudflare Pages for the site, R2 for the installers
 
 1. Create a Cloudflare Pages project from a repository that contains only this `site/` folder. Pages will serve `index.html`.
-2. Create an R2 bucket for the installers. Upload the Windows file (~510 MB) and the Mac file (~270 MB).
+2. Create an R2 bucket for the installers. Upload the Windows file (~180 MB) and the Mac file (~180 MB).
 3. Give those two objects a public URL (R2 public access or a custom domain on the bucket).
 4. Paste those two URLs into `windowsUrl` and `macUrl` in `config.js`, then redeploy the Pages project so the buttons pick them up.
 

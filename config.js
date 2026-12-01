@@ -4,5 +4,5 @@
 window.CALL_COACH_SITE = {
   productName: "Call Coach",
   windowsUrl: "https://github.com/Trentonlewis06/call-coach-download/releases/download/v0.4.0/Call-Coach-0.4.0-win-x64-setup.exe",
-  macUrl: "https://github.com/Trentonlewis06/call-coach-download/releases/download/v0.3.1/Call-Coach-0.3.1-arm64.dmg"
+  macUrl: "https://github.com/Trentonlewis06/call-coach-download/releases/download/v0.4.0/Call-Coach-0.4.0-arm64.dmg"
 };
